@@ -69,11 +69,11 @@ export function Services() {
               key={s.code}
               className="group overflow-hidden border border-line bg-white transition hover:-translate-y-0.5 hover:border-ink hover:shadow-hard-gray"
             >
-              <div className="border-b border-line bg-paper p-4">
+              <div className="flex h-[200px] items-center justify-center border-b border-line bg-[#f7f7f5] p-6">
                 <img
                   src={s.image}
                   alt=""
-                  className="mx-auto h-[140px] w-full object-contain"
+                  className="h-full w-full max-w-[220px] object-contain"
                 />
               </div>
               <div className="p-6">
