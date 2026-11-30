@@ -22,8 +22,10 @@ export function SiteHeader() {
 
   return (
     <header
-      className={`sticky top-0 z-40 border-b border-line/80 backdrop-blur ${
-        scrolled ? "bg-paper/95" : "bg-paper/80"
+      className={`sticky top-0 z-40 border-b border-line/80 backdrop-blur transition-[background-color,box-shadow] duration-300 ${
+        scrolled
+          ? "bg-paper/95 shadow-[0_8px_30px_rgba(10,10,10,0.04)]"
+          : "bg-paper/80 shadow-none"
       }`}
     >
       <div className="mx-auto flex h-[64px] max-w-[1200px] items-center justify-between px-5 md:px-8">
@@ -54,10 +56,15 @@ export function SiteHeader() {
         </button>
       </div>
       {open ? (
-        <div className="border-t border-line bg-paper px-5 py-5 md:hidden">
+        <div className="menu-panel border-t border-line bg-paper px-5 py-5 md:hidden">
           <div className="flex flex-col gap-4 text-[15px]">
             {links.map((l) => (
-              <a key={l.href} href={l.href} onClick={() => setOpen(false)}>
+              <a
+                key={l.href}
+                href={l.href}
+                className="transition hover:text-orange"
+                onClick={() => setOpen(false)}
+              >
                 {l.label}
               </a>
             ))}

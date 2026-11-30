@@ -25,7 +25,7 @@ export function Hero() {
               us.
             </p>
             <div className="fade-up delay-3 mt-8 flex flex-wrap gap-3">
-              <a href="#contact" className="btn-primary">
+              <a href="#contact" className="btn-primary cta-pulse">
                 Start a project <span aria-hidden>→</span>
               </a>
               <a href="#services" className="btn-ghost !border-ink/20">
@@ -43,7 +43,7 @@ export function Hero() {
             height={900}
             priority
             unoptimized
-            className="absolute bottom-[-4%] left-1/2 h-[72%] w-auto max-w-none -translate-x-[48%] object-contain object-bottom sm:h-[78%] md:bottom-[-6%] md:h-[90%] md:-translate-x-[44%] lg:h-[96%]"
+            className="hero-scene absolute bottom-[-4%] left-1/2 h-[72%] w-auto max-w-none object-contain object-bottom sm:h-[78%] md:bottom-[-6%] md:h-[90%] lg:h-[96%]"
           />
 
           <div className="absolute inset-0 mx-auto hidden max-w-[1400px] md:block">
@@ -54,7 +54,7 @@ export function Hero() {
                 style={{
                   top: l.top,
                   left: l.left,
-                  animationDelay: `${400 + i * 90}ms`,
+                  animationDelay: `${420 + i * 100}ms, ${900 + i * 180}ms`,
                 }}
               >
                 {l.text}

@@ -1,3 +1,5 @@
+import { Reveal } from "./Reveal";
+
 const values = [
   {
     n: "01",
@@ -21,7 +23,7 @@ export function Company() {
     <section id="company" className="border-t border-line bg-paper">
       <div className="mx-auto max-w-[1200px] px-5 py-16 md:px-8 md:py-24">
         <div className="grid gap-10 lg:grid-cols-[0.95fr_1.05fr] lg:gap-14">
-          <div>
+          <Reveal>
             <p className="eyebrow">Company</p>
             <h2 className="mt-4 text-[36px] font-semibold leading-[1.1] tracking-[-0.035em] md:text-[48px]">
               A studio for teams that need software to work.
@@ -37,41 +39,46 @@ export function Company() {
                 <p className="text-[20px] font-semibold tracking-[-0.02em]">
                   Operator-led
                 </p>
-                <p className="mt-1 text-[12px] text-mute">Scoping with the people who use it</p>
+                <p className="mt-1 text-[12px] text-mute">
+                  Scoping with the people who use it
+                </p>
               </div>
               <div>
                 <p className="text-[20px] font-semibold tracking-[-0.02em]">
                   Vertical slices
                 </p>
-                <p className="mt-1 text-[12px] text-mute">Working software every sprint</p>
+                <p className="mt-1 text-[12px] text-mute">
+                  Working software every sprint
+                </p>
               </div>
               <div>
                 <p className="text-[20px] font-semibold tracking-[-0.02em]">
                   Clean handoff
                 </p>
-                <p className="mt-1 text-[12px] text-mute">Docs, roles, and ownership included</p>
+                <p className="mt-1 text-[12px] text-mute">
+                  Docs, roles, and ownership included
+                </p>
               </div>
             </div>
             <a href="#contact" className="btn-primary mt-8 inline-flex">
               Talk to us <span aria-hidden>→</span>
             </a>
-          </div>
+          </Reveal>
           <div className="grid gap-3">
-            {values.map((v) => (
-              <div
-                key={v.title}
-                className="flex gap-5 rounded-card border border-line bg-cream p-6 md:p-7"
-              >
-                <span className="text-[13px] font-medium text-orange">{v.n}</span>
-                <div>
-                  <h3 className="text-[20px] font-semibold tracking-[-0.02em]">
-                    {v.title}
-                  </h3>
-                  <p className="mt-2 text-[14px] leading-relaxed text-mute">
-                    {v.body}
-                  </p>
+            {values.map((v, i) => (
+              <Reveal key={v.title} delay={100 + i * 90}>
+                <div className="flex gap-5 rounded-card border border-line bg-cream p-6 transition duration-300 hover:-translate-y-0.5 hover:border-ink/15 md:p-7">
+                  <span className="text-[13px] font-medium text-orange">{v.n}</span>
+                  <div>
+                    <h3 className="text-[20px] font-semibold tracking-[-0.02em]">
+                      {v.title}
+                    </h3>
+                    <p className="mt-2 text-[14px] leading-relaxed text-mute">
+                      {v.body}
+                    </p>
+                  </div>
                 </div>
-              </div>
+              </Reveal>
             ))}
           </div>
         </div>
