@@ -7,24 +7,23 @@ const items = [
 
 export function TrustBar() {
   return (
-    <section className="border-y border-line bg-cream">
-      <div className="mx-auto grid max-w-[1200px] grid-cols-2 md:grid-cols-4">
-        {items.map((item, i) => (
-          <div
-            key={item.label}
-            className={[
-              "px-5 py-8 md:px-8",
-              i % 2 === 0 ? "border-r border-line" : "",
-              i < 2 ? "border-b border-line md:border-b-0" : "",
-              i < 3 ? "md:border-r md:border-line" : "",
-            ].join(" ")}
-          >
-            <p className="text-[12px] tracking-[-0.01em] text-mute">{item.label}</p>
-            <p className="mt-2 text-[22px] font-semibold tracking-[-0.03em] text-ink md:text-[24px]">
-              {item.value}
-            </p>
-          </div>
-        ))}
+    <section className="bg-ink text-white">
+      <div className="mx-auto max-w-[1200px] px-5 py-10 md:px-8 md:py-12">
+        <p className="text-center text-[13px] text-white/45">
+          Built for operators who need systems that ship
+        </p>
+        <div className="mt-8 grid grid-cols-2 gap-px overflow-hidden rounded-card bg-white/10 md:grid-cols-4">
+          {items.map((item) => (
+            <div key={item.label} className="bg-ink px-5 py-7 md:px-7">
+              <p className="text-[12px] tracking-[-0.01em] text-white/45">
+                {item.label}
+              </p>
+              <p className="mt-2 text-[22px] font-semibold tracking-[-0.03em] text-white md:text-[24px]">
+                {item.value}
+              </p>
+            </div>
+          ))}
+        </div>
       </div>
     </section>
   );
