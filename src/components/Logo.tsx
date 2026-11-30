@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export function Logo({
   className = "",
   light = false,
@@ -7,7 +9,7 @@ export function Logo({
 }) {
   const ink = light ? "#ffffff" : "#0a0a0a";
   return (
-    <a
+    <Link
       href="/"
       className={`inline-flex items-center gap-2.5 ${className}`}
       aria-label="CraftPaddle home"
@@ -18,6 +20,6 @@ export function Logo({
         <path d="M7 5h4M5 7v4" stroke={ink} strokeWidth="1.4" strokeLinecap="round" />
       </svg>
       <span className="text-[17px] font-semibold tracking-[-0.02em]">CraftPaddle</span>
-    </a>
+    </Link>
   );
 }

@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useState } from "react";
 
 const steps = [
@@ -195,10 +196,12 @@ export function Approach() {
             <div className="flex flex-col">
               <div className="relative min-h-[260px] flex-1 border-b border-white/10 bg-[#0d0d0d] p-5 md:min-h-[320px] md:p-8">
                 <div className="absolute inset-5 overflow-hidden rounded-2xl border border-white/10 md:inset-8">
-                  <img
+                  <Image
                     src="/media/approach-scene.jpg"
                     alt=""
-                    className={`absolute inset-0 h-full w-full object-cover transition duration-500 ${
+                    fill
+                    sizes="(max-width: 768px) 100vw, 50vw"
+                    className={`object-cover transition duration-500 ${
                       active === 0 ? "opacity-100" : "opacity-25"
                     }`}
                   />

@@ -1,3 +1,5 @@
+import Image from "next/image";
+
 const labels = [
   { text: "Sales CRM", top: "56%", left: "6%" },
   { text: "Ops ERP", top: "40%", left: "26%" },
@@ -34,9 +36,13 @@ export function Hero() {
         </div>
 
         <div className="pointer-events-none absolute inset-x-0 bottom-0 top-[160px] select-none md:top-[100px]">
-          <img
+          <Image
             src="/media/hero-scene.svg"
             alt="Modular operations systems illustrated as an isometric campus"
+            width={1600}
+            height={900}
+            priority
+            unoptimized
             className="absolute bottom-[-4%] left-1/2 h-[72%] w-auto max-w-none -translate-x-[48%] object-contain object-bottom sm:h-[78%] md:bottom-[-6%] md:h-[90%] md:-translate-x-[44%] lg:h-[96%]"
           />
 
