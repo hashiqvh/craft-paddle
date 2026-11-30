@@ -22,7 +22,7 @@ export function Company() {
       <div className="mx-auto max-w-[1200px] px-5 py-16 md:px-8 md:py-20">
         <div className="grid gap-10 lg:grid-cols-[0.95fr_1.05fr] lg:gap-14">
           <div>
-            <p className="eyebrow">04 · Company</p>
+            <p className="eyebrow">03 · Company</p>
             <h2 className="mt-3 font-serif text-[34px] font-medium leading-[1.05] tracking-[-0.03em] md:text-[44px]">
               A studio for teams that need{" "}
               <span className="text-[#9a9a9a]">software to work.</span>
