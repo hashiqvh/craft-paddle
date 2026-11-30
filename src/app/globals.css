@@ -12,6 +12,32 @@
   --orange: #ff8933;
 }
 
+/* Ensure theme surfaces always resolve (JIT can miss rare utilities) */
+.bg-cream {
+  background-color: var(--cream) !important;
+}
+.bg-sand {
+  background-color: var(--sand) !important;
+}
+.bg-orange {
+  background-color: var(--orange) !important;
+}
+.bg-ink {
+  background-color: var(--ink) !important;
+}
+.bg-paper {
+  background-color: var(--paper) !important;
+}
+.text-orange {
+  color: var(--orange) !important;
+}
+.text-mute {
+  color: var(--mute) !important;
+}
+.text-ink {
+  color: var(--ink) !important;
+}
+
 * {
   box-sizing: border-box;
 }
