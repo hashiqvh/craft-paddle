@@ -1,8 +1,8 @@
 type IconProps = { className?: string };
 
-const blue = "#3b82f6";
-const blueDeep = "#2563eb";
 const orange = "#ff8933";
+const orangeDeep = "#e67620";
+const orangeSoft = "#ff9d52";
 const white = "#ffffff";
 const soft = "#f3eee4";
 const mid = "#d4cdc0";
@@ -51,15 +51,15 @@ export function IconErp({ className }: IconProps) {
       </g>
       <g transform="translate(38,38)">
         <path d="M0 28l28-16 28 16v30l-28 16L0 58V28z" fill={orange} stroke={ink} strokeWidth="1.3" />
-        <path d="M0 28l28 16v30L0 58V28z" fill="#e67620" stroke={ink} strokeWidth="1.1" />
-        <path d="M28 44l28-16v30l-28 16V44z" fill="#ff9d52" stroke={ink} strokeWidth="1.1" />
+        <path d="M0 28l28 16v30L0 58V28z" fill={orangeDeep} stroke={ink} strokeWidth="1.1" />
+        <path d="M28 44l28-16v30l-28 16V44z" fill={orangeSoft} stroke={ink} strokeWidth="1.1" />
         <path d="M28 12v46" stroke="#fff" strokeWidth="4" strokeLinecap="round" opacity="0.75" />
       </g>
       {/* clipboard */}
       <g transform="translate(122,34)">
         <rect x="0" y="16" width="52" height="96" rx="6" fill={white} stroke={ink} strokeWidth="1.3" />
         <path d="M52 22v84c0 4-2 7-7 9l12-7V30L52 22z" fill={side} stroke={ink} strokeWidth="1.1" />
-        <rect x="14" y="6" width="24" height="18" rx="4" fill={blue} stroke={ink} strokeWidth="1.1" />
+        <rect x="14" y="6" width="24" height="18" rx="4" fill={orange} stroke={ink} strokeWidth="1.1" />
         <path d="M12 44h28M12 60h22M12 76h26" stroke={mid} strokeWidth="4" strokeLinecap="round" />
       </g>
     </svg>
@@ -87,7 +87,7 @@ export function IconHrms({ className }: IconProps) {
               width={11}
               height={11}
               rx={2}
-              fill={r === 3 && c === 2 ? blue : soft}
+              fill={r === 3 && c === 2 ? orange : soft}
               stroke={ink}
               strokeWidth="0.9"
             />
@@ -100,9 +100,9 @@ export function IconHrms({ className }: IconProps) {
         <rect x="0" y="10" width="56" height="92" rx="8" fill={white} stroke={ink} strokeWidth="1.3" />
         <path d="M56 18v76c0 4-2 7-7 9l12-7V26L56 18z" fill={side} stroke={ink} strokeWidth="1.1" />
         <circle cx="28" cy="44" r="16" fill={soft} />
-        <circle cx="28" cy="40" r="8" fill={blue} />
-        <path d="M12 64c2-10 9-14 16-14s14 4 16 14v6H12v-6z" fill={blue} />
-        <rect x="14" y="78" width="28" height="7" rx="2" fill={blue} />
+        <circle cx="28" cy="40" r="8" fill={orange} />
+        <path d="M12 64c2-10 9-14 16-14s14 4 16 14v6H12v-6z" fill={orange} />
+        <rect x="14" y="78" width="28" height="7" rx="2" fill={orange} />
       </g>
     </svg>
   );
@@ -115,13 +115,13 @@ export function IconWeb({ className }: IconProps) {
       <g transform="translate(20,36)">
         <rect x="0" y="14" width="148" height="96" rx="10" fill={white} stroke={ink} strokeWidth="1.4" />
         <path d="M148 24v76c0 6-4 10-10 12l16-10V34L148 24z" fill={side} stroke={ink} strokeWidth="1.2" />
-        <path d="M0 14h148l16 10H16L0 14z" fill={blue} stroke={ink} strokeWidth="1.2" />
+        <path d="M0 14h148l16 10H16L0 14z" fill={orange} stroke={ink} strokeWidth="1.2" />
         <circle cx="20" cy="24" r="4.5" fill={white} />
         <circle cx="36" cy="24" r="4.5" fill={white} />
         <circle cx="52" cy="24" r="4.5" fill={white} />
         <rect x="18" y="48" width="56" height="46" rx="5" fill={soft} stroke={ink} strokeWidth="1" />
         <rect x="84" y="48" width="48" height="18" rx="4" fill={soft} stroke={ink} strokeWidth="1" />
-        <rect x="84" y="76" width="36" height="18" rx="4" fill={blue} />
+        <rect x="84" y="76" width="36" height="18" rx="4" fill={orange} />
       </g>
     </svg>
   );
@@ -144,12 +144,12 @@ export function IconMobile({ className }: IconProps) {
         {/* top face */}
         <path d="M6 30c0-8 6-14 14-14h34c8 0 14 6 14 14l-10 5H16L6 30z" fill={soft} stroke={ink} strokeWidth="1.2" />
         {/* screen */}
-        <rect x="14" y="34" width="46" height="100" rx="6" fill="#f4f6fb" stroke={ink} strokeWidth="1.1" />
-        <rect x="19" y="40" width="36" height="14" rx="4" fill={blue} />
+        <rect x="14" y="34" width="46" height="100" rx="6" fill="#f7f3ea" stroke={ink} strokeWidth="1.1" />
+        <rect x="19" y="40" width="36" height="14" rx="4" fill={orange} />
         <circle cx="37" cy="74" r="10" fill={mid} />
         <path d="M23 92h28" stroke={mid} strokeWidth="4" strokeLinecap="round" />
         <path d="M26 102h22" stroke={mid} strokeWidth="4" strokeLinecap="round" />
-        <rect x="19" y="114" width="36" height="12" rx="4" fill={blue} />
+        <rect x="19" y="114" width="36" height="12" rx="4" fill={orange} />
         <rect x="28" y="142" width="18" height="5" rx="2.5" fill={mid} />
       </g>
     </svg>
@@ -184,7 +184,7 @@ export function IconCustom({ className }: IconProps) {
       {/* center connecting piece */}
       <g transform="translate(72,72)">
         <rect x="0" y="0" width="52" height="52" rx="10" fill={orange} stroke={ink} strokeWidth="1.4" />
-        <path d="M52 8l10 8v36l-10 8V8z" fill="#e67620" stroke={ink} strokeWidth="1.1" />
+        <path d="M52 8l10 8v36l-10 8V8z" fill={orangeDeep} stroke={ink} strokeWidth="1.1" />
         <path d="M16 16h20v20H16z" fill="#fff" opacity="0.25" />
       </g>
     </svg>

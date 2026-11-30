@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "CraftPaddle — Software solutions for operations",
+  title: "CraftPaddle — Software solutions studio",
   description:
-    "CraftPaddle builds CRM, ERP, HRMS, websites, mobile apps, and custom software that solve real operational problems.",
+    "CraftPaddle designs and ships operational software — CRM, ERP, HRMS, web, and mobile — with a clear first slice and a clean handoff.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

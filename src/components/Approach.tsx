@@ -52,14 +52,14 @@ function StepVisual({ kind }: { kind: string }) {
           <rect x="220" y="150" width="160" height="90" rx="12" />
         </g>
         <circle cx="80" cy="90" r="14" fill="#ff8933" />
-        <circle cx="118" cy="90" r="14" fill="#3b82f6" />
+        <circle cx="118" cy="90" r="14" fill="#ffc48a" />
         <circle cx="156" cy="90" r="14" fill="#fff" fillOpacity="0.35" />
         <rect x="56" y="130" width="120" height="8" rx="4" fill="#fff" fillOpacity="0.2" />
         <rect x="56" y="150" width="90" height="8" rx="4" fill="#fff" fillOpacity="0.12" />
         <rect x="56" y="170" width="105" height="8" rx="4" fill="#fff" fillOpacity="0.12" />
         <rect x="244" y="70" width="110" height="10" rx="5" fill="#ff8933" />
         <rect x="244" y="100" width="80" height="8" rx="4" fill="#fff" fillOpacity="0.2" />
-        <rect x="244" y="180" width="100" height="10" rx="5" fill="#3b82f6" />
+        <rect x="244" y="180" width="100" height="10" rx="5" fill="#e08a4a" />
         <rect x="244" y="210" width="70" height="8" rx="4" fill="#fff" fillOpacity="0.2" />
       </svg>
     );
@@ -71,7 +71,7 @@ function StepVisual({ kind }: { kind: string }) {
         <rect x="40" y="48" width="200" height="184" rx="14" fill="none" stroke="#fff" strokeOpacity="0.18" />
         <rect x="58" y="68" width="164" height="28" rx="8" fill="#ff8933" />
         <rect x="58" y="112" width="100" height="70" rx="10" fill="#fff" fillOpacity="0.08" stroke="#fff" strokeOpacity="0.15" />
-        <rect x="168" y="112" width="54" height="70" rx="10" fill="#3b82f6" fillOpacity="0.5" />
+        <rect x="168" y="112" width="54" height="70" rx="10" fill="#ff8933" fillOpacity="0.55" />
         <rect x="58" y="196" width="164" height="16" rx="8" fill="#fff" fillOpacity="0.12" />
         <g transform="translate(270,70)">
           {[0, 1, 2, 3].map((i) => (
@@ -125,7 +125,7 @@ function StepVisual({ kind }: { kind: string }) {
       <path d="M138 130l8 8 16-18" stroke="#fff" strokeWidth="3" fill="none" strokeLinecap="round" />
       <rect x="200" y="108" width="120" height="12" rx="6" fill="#fff" fillOpacity="0.3" />
       <rect x="200" y="132" width="90" height="10" rx="5" fill="#fff" fillOpacity="0.15" />
-      <rect x="200" y="156" width="110" height="10" rx="5" fill="#3b82f6" fillOpacity="0.7" />
+      <rect x="200" y="156" width="110" height="10" rx="5" fill="#ff8933" fillOpacity="0.85" />
     </svg>
   );
 }
@@ -240,15 +240,15 @@ export function Approach() {
           <div className="border-b border-white/10 p-7 md:border-b-0 md:border-r md:p-9">
             <p className="text-[14px] italic text-white/50">Fixed scope</p>
             <p className="mt-3 text-[16px] leading-relaxed text-white/75">
-              Clear outcome, timeline, and price for a defined CRM, ERP, or
-              product slice.
+              A written outcome, timeline, and price for a single slice — useful
+              when the problem is already well defined.
             </p>
           </div>
           <div className="p-7 md:p-9">
             <p className="text-[14px] italic text-white/50">Embedded squad</p>
             <p className="mt-3 text-[16px] leading-relaxed text-white/75">
-              A product + engineering pod that ships continuously inside your
-              roadmap.
+              A product and engineering pod inside your roadmap when priorities
+              shift weekly and you need continuous shipping.
             </p>
           </div>
         </div>

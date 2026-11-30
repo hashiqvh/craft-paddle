@@ -29,8 +29,8 @@ export function SiteFooter() {
         <div>
           <Logo light />
           <p className="mt-4 max-w-[320px] text-[14px] leading-relaxed text-white/50">
-            Software solutions for operations — CRM, ERP, HRMS, web, and mobile —
-            crafted to solve the problem in front of you.
+            CraftPaddle designs and ships operational software with a clear
+            first slice and a clean handoff.
           </p>
         </div>
         {cols.map((col) => (
@@ -51,7 +51,7 @@ export function SiteFooter() {
       <div className="border-t border-white/10">
         <div className="mx-auto flex max-w-[1200px] flex-col gap-2 px-5 py-4 text-[12px] text-white/35 md:flex-row md:items-center md:justify-between md:px-8">
           <span>© {new Date().getFullYear()} CraftPaddle</span>
-          <span>Built for operators · Shipped by builders</span>
+          <span>hello@craftpaddle.com</span>
         </div>
       </div>
     </footer>

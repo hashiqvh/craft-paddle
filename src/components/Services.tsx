@@ -11,42 +11,42 @@ const services = [
   {
     code: "01",
     title: "CRM",
-    body: "Pipelines, lead capture, and customer 360 workflows shaped around how your team sells.",
+    body: "Lead intake, pipeline stages, and customer history in one place your sales team actually opens every day.",
     tags: ["Leads", "Pipeline", "Automation"],
     Icon: IconCrm,
   },
   {
     code: "02",
     title: "ERP",
-    body: "Orders, inventory, and finance in one connected system — without enterprise bloat.",
+    body: "Orders, stock, and finance connected so store and warehouse numbers stop disagreeing by Friday.",
     tags: ["Orders", "Inventory", "Finance"],
     Icon: IconErp,
   },
   {
     code: "03",
     title: "HRMS",
-    body: "Hiring, attendance, and employee self-serve that cut admin load for people teams.",
+    body: "Onboarding, attendance, and self-serve people workflows that cut spreadsheet admin for HR.",
     tags: ["People", "Attendance", "Self-serve"],
     Icon: IconHrms,
   },
   {
     code: "04",
     title: "Websites",
-    body: "Marketing sites and portals that look sharp, convert, and stay easy to iterate.",
+    body: "Marketing sites and client portals that load fast, convert cleanly, and stay easy to update.",
     tags: ["Marketing", "Portals", "CMS"],
     Icon: IconWeb,
   },
   {
     code: "05",
     title: "Mobile apps",
-    body: "iOS and Android for customers and field teams — including offline-friendly patterns.",
+    body: "iOS and Android for customers and field staff, including offline-friendly patterns where coverage fails.",
     tags: ["iOS", "Android", "Field ops"],
     Icon: IconMobile,
   },
   {
     code: "06",
     title: "Custom solutions",
-    body: "Integrations and internal tools when off-the-shelf software stops fitting the process.",
+    body: "APIs and internal tools when packaged software cannot match the process you already run.",
     tags: ["APIs", "Internal tools", "Workflows"],
     Icon: IconCustom,
   },
@@ -59,11 +59,11 @@ export function Services() {
         <div className="mb-10 max-w-[640px] md:mb-14">
           <p className="eyebrow">What we ship</p>
           <h2 className="mt-4 text-[36px] font-semibold leading-[1.1] tracking-[-0.035em] md:text-[48px]">
-            Six product lines. One studio that ships them.
+            Six capabilities. Scoped to the problem in front of you.
           </h2>
           <p className="mt-4 max-w-[480px] text-[16px] leading-relaxed text-mute">
-            Start with a focused slice — or a custom build around the process
-            that is actually broken.
+            Pick one line to start — or combine them when sales, people, and
+            delivery need to share the same source of truth.
           </p>
         </div>
 

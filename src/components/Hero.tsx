@@ -1,10 +1,10 @@
 const labels = [
-  { text: "CRM pipelines", top: "56%", left: "6%" },
-  { text: "ERP inventory", top: "40%", left: "26%" },
-  { text: "HRMS onboarding", top: "66%", left: "34%" },
-  { text: "Custom workflows", top: "32%", left: "60%" },
-  { text: "Websites & portals", top: "50%", left: "70%" },
-  { text: "Mobile apps", top: "70%", left: "78%" },
+  { text: "Sales CRM", top: "56%", left: "6%" },
+  { text: "Ops ERP", top: "40%", left: "26%" },
+  { text: "People HRMS", top: "66%", left: "34%" },
+  { text: "Internal tools", top: "32%", left: "60%" },
+  { text: "Customer sites", top: "50%", left: "70%" },
+  { text: "Field apps", top: "70%", left: "78%" },
 ];
 
 export function Hero() {
@@ -18,8 +18,9 @@ export function Hero() {
               Build the systems your business runs on block by block.
             </h1>
             <p className="fade-up delay-2 mt-5 max-w-[460px] text-[17px] leading-[1.55] text-mute">
-              We design and ship CRM, ERP, HRMS, websites, and mobile apps —
-              practical software that fixes real operational problems.
+              CraftPaddle turns messy operational work into reliable software —
+              from the first workflow map to a system your team can run without
+              us.
             </p>
             <div className="fade-up delay-3 mt-8 flex flex-wrap gap-3">
               <a href="#contact" className="btn-primary">

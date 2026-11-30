@@ -13,8 +13,6 @@ const config: Config = {
         sand: "#ebe4d6",
         orange: "#ff8933",
         "orange-soft": "#ffa666",
-        blue: "#3b82f6",
-        "blue-soft": "#dbeafe",
       },
       fontFamily: {
         serif: ['"Fraunces"', "Georgia", "serif"],
