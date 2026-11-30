@@ -1,11 +1,17 @@
 import type { Metadata } from "next";
 import "./globals.css";
 
+const siteUrl = "https://www.craftpaddle.com";
+
 export const metadata: Metadata = {
-  metadataBase: new URL("https://craftpaddle.com"),
+  // Must match the canonical host (apex 308s → www; crawlers often skip OG redirects)
+  metadataBase: new URL(siteUrl),
   title: "CraftPaddle — Software solutions studio",
   description:
     "CraftPaddle designs and ships operational software — CRM, ERP, HRMS, web, and mobile — with a clear first slice and a clean handoff.",
+  alternates: {
+    canonical: "/",
+  },
   icons: {
     icon: [
       { url: "/favicon.svg", type: "image/svg+xml" },
@@ -16,13 +22,16 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
+    url: siteUrl,
     siteName: "CraftPaddle",
     title: "CraftPaddle — Software solutions studio",
     description:
       "Operational software for growing teams — CRM, ERP, HRMS, web, and mobile, built with a clear first slice and a clean handoff.",
     images: [
       {
-        url: "/og.png",
+        url: `${siteUrl}/og.png`,
+        secureUrl: `${siteUrl}/og.png`,
+        type: "image/png",
         width: 1200,
         height: 630,
         alt: "CraftPaddle — Software solutions studio",
@@ -34,7 +43,7 @@ export const metadata: Metadata = {
     title: "CraftPaddle — Software solutions studio",
     description:
       "Operational software for growing teams — CRM, ERP, HRMS, web, and mobile, built with a clear first slice and a clean handoff.",
-    images: ["/og.png"],
+    images: [`${siteUrl}/og.png`],
   },
 };
 
