@@ -25,7 +25,7 @@ export function Hero() {
               us.
             </p>
             <div className="fade-up delay-3 mt-8 flex flex-wrap gap-3">
-              <a href="#contact" className="btn-primary cta-pulse">
+              <a href="#contact" className="btn-primary">
                 Start a project <span aria-hidden>→</span>
               </a>
               <a href="#services" className="btn-ghost !border-ink/20">
@@ -35,7 +35,7 @@ export function Hero() {
           </div>
         </div>
 
-        <div className="pointer-events-none absolute inset-x-0 bottom-0 top-[160px] select-none md:top-[100px]">
+        <div className="hero-scene-wrap pointer-events-none absolute inset-x-0 bottom-0 top-[160px] select-none md:top-[100px]">
           <Image
             src="/media/hero-scene.svg"
             alt="Modular operations systems illustrated as an isometric campus"
@@ -50,11 +50,11 @@ export function Hero() {
             {labels.map((l, i) => (
               <span
                 key={l.text}
-                className="hero-label absolute rounded-full border border-black/[0.06] bg-sand/90 px-3 py-1.5 text-[12px] tracking-[-0.01em] text-ink/80 shadow-sm backdrop-blur-sm"
+                className="hero-label absolute rounded-full border border-black/[0.06] bg-sand/90 px-3 py-1.5 text-[12px] tracking-[-0.01em] text-ink/80 shadow-sm"
                 style={{
                   top: l.top,
                   left: l.left,
-                  animationDelay: `${420 + i * 100}ms, ${900 + i * 180}ms`,
+                  animationDelay: `${420 + i * 100}ms`,
                 }}
               >
                 {l.text}

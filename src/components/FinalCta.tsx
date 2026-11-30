@@ -50,7 +50,7 @@ export function FinalCta() {
               <div className="mt-10">
                 <a
                   href="mailto:hello@craftpaddle.com"
-                  className="cta-pulse inline-flex items-center justify-center gap-2 rounded-full px-5 py-3.5 text-[15px] font-medium text-white transition hover:opacity-90"
+                  className="inline-flex items-center justify-center gap-2 rounded-full px-5 py-3.5 text-[15px] font-medium text-white transition hover:opacity-90"
                   style={{ backgroundColor: "#0a0a0a" }}
                 >
                   hello@craftpaddle.com <span aria-hidden>→</span>

@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { Reveal } from "./Reveal";
 
 const steps = [
@@ -53,17 +53,13 @@ function StepVisual({ kind }: { kind: string }) {
           <rect x="220" y="40" width="160" height="90" rx="12" />
           <rect x="220" y="150" width="160" height="90" rx="12" />
         </g>
-        <circle cx="80" cy="90" r="14" fill="#ff8933">
-          <animate attributeName="r" values="12;15;12" dur="2.4s" repeatCount="indefinite" />
-        </circle>
+        <circle cx="80" cy="90" r="14" fill="#ff8933" />
         <circle cx="118" cy="90" r="14" fill="#ffc48a" />
         <circle cx="156" cy="90" r="14" fill="#fff" fillOpacity="0.35" />
-        <rect x="56" y="130" width="120" height="8" rx="4" fill="#fff" fillOpacity="0.2" className="draw-bar" />
+        <rect x="56" y="130" width="120" height="8" rx="4" fill="#fff" fillOpacity="0.2" />
         <rect x="56" y="150" width="90" height="8" rx="4" fill="#fff" fillOpacity="0.12" />
         <rect x="56" y="170" width="105" height="8" rx="4" fill="#fff" fillOpacity="0.12" />
-        <rect x="244" y="70" width="110" height="10" rx="5" fill="#ff8933">
-          <animate attributeName="width" values="70;110;70" dur="3.2s" repeatCount="indefinite" />
-        </rect>
+        <rect x="244" y="70" width="110" height="10" rx="5" fill="#ff8933" />
         <rect x="244" y="100" width="80" height="8" rx="4" fill="#fff" fillOpacity="0.2" />
         <rect x="244" y="180" width="100" height="10" rx="5" fill="#e08a4a" />
         <rect x="244" y="210" width="70" height="8" rx="4" fill="#fff" fillOpacity="0.2" />
@@ -75,9 +71,7 @@ function StepVisual({ kind }: { kind: string }) {
       <svg viewBox="0 0 420 280" className="h-full w-full" aria-hidden>
         <rect width="420" height="280" fill="#111" rx="16" />
         <rect x="40" y="48" width="200" height="184" rx="14" fill="none" stroke="#fff" strokeOpacity="0.18" />
-        <rect x="58" y="68" width="164" height="28" rx="8" fill="#ff8933">
-          <animate attributeName="opacity" values="0.7;1;0.7" dur="2s" repeatCount="indefinite" />
-        </rect>
+        <rect x="58" y="68" width="164" height="28" rx="8" fill="#ff8933" />
         <rect x="58" y="112" width="100" height="70" rx="10" fill="#fff" fillOpacity="0.08" stroke="#fff" strokeOpacity="0.15" />
         <rect x="168" y="112" width="54" height="70" rx="10" fill="#ff8933" fillOpacity="0.55" />
         <rect x="58" y="196" width="164" height="16" rx="8" fill="#fff" fillOpacity="0.12" />
@@ -94,11 +88,7 @@ function StepVisual({ kind }: { kind: string }) {
               fillOpacity={i === 1 ? 1 : 0.08}
               stroke="#fff"
               strokeOpacity="0.15"
-            >
-              {i === 1 ? (
-                <animate attributeName="x" values="0;4;0" dur="2.6s" repeatCount="indefinite" />
-              ) : null}
-            </rect>
+            />
           ))}
         </g>
       </svg>
@@ -119,11 +109,7 @@ function StepVisual({ kind }: { kind: string }) {
               rx="5"
               fill={col === 1 ? "#ff8933" : "#fff"}
               fillOpacity={col === 1 ? 1 : 0.25}
-            >
-              {col === 1 ? (
-                <animate attributeName="width" values="40;72;40" dur="2.8s" repeatCount="indefinite" />
-              ) : null}
-            </rect>
+            />
             {[0, 1, 2, 3].map((r) => (
               <rect
                 key={r}
@@ -134,15 +120,7 @@ function StepVisual({ kind }: { kind: string }) {
                 rx="6"
                 fill="#fff"
                 fillOpacity="0.12"
-              >
-                <animate
-                  attributeName="opacity"
-                  values="0.08;0.28;0.08"
-                  dur={`${2.2 + r * 0.25}s`}
-                  begin={`${col * 0.2 + r * 0.12}s`}
-                  repeatCount="indefinite"
-                />
-              </rect>
+              />
             ))}
           </g>
         ))}
@@ -153,15 +131,11 @@ function StepVisual({ kind }: { kind: string }) {
     <svg viewBox="0 0 420 280" className="h-full w-full" aria-hidden>
       <rect width="420" height="280" fill="#111" rx="16" />
       <rect x="70" y="60" width="280" height="160" rx="16" fill="#fff" fillOpacity="0.04" stroke="#fff" strokeOpacity="0.15" />
-      <circle cx="150" cy="130" r="28" fill="#ff8933">
-        <animate attributeName="r" values="26;30;26" dur="2.2s" repeatCount="indefinite" />
-      </circle>
+      <circle cx="150" cy="130" r="28" fill="#ff8933" />
       <path d="M138 130l8 8 16-18" stroke="#fff" strokeWidth="3" fill="none" strokeLinecap="round" />
       <rect x="200" y="108" width="120" height="12" rx="6" fill="#fff" fillOpacity="0.3" />
       <rect x="200" y="132" width="90" height="10" rx="5" fill="#fff" fillOpacity="0.15" />
-      <rect x="200" y="156" width="110" height="10" rx="5" fill="#ff8933" fillOpacity="0.85">
-        <animate attributeName="width" values="60;110;60" dur="3s" repeatCount="indefinite" />
-      </rect>
+      <rect x="200" y="156" width="110" height="10" rx="5" fill="#ff8933" fillOpacity="0.85" />
     </svg>
   );
 }
@@ -170,28 +144,10 @@ export function Approach() {
   const [active, setActive] = useState(0);
   const step = steps[active];
 
-  // Gentle auto-advance when the section is idle (paused on interaction)
-  const [paused, setPaused] = useState(false);
-  useEffect(() => {
-    if (paused) return;
-    const reduced =
-      typeof window !== "undefined" &&
-      window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (reduced) return;
-    const id = window.setInterval(() => {
-      setActive((v) => (v + 1) % steps.length);
-    }, 5200);
-    return () => window.clearInterval(id);
-  }, [paused]);
-
   return (
     <section id="approach" className="relative overflow-hidden bg-ink text-white">
       <div className="ambient-glow left-[10%] top-[-10%]" aria-hidden />
-      <div
-        className="ambient-glow right-[-5%] bottom-[10%]"
-        style={{ animationDelay: "3s" }}
-        aria-hidden
-      />
+      <div className="ambient-glow bottom-[10%] right-[-5%]" aria-hidden />
       <div className="relative mx-auto max-w-[1200px] px-5 py-16 md:px-8 md:py-24">
         <div className="mb-10 flex flex-col gap-6 md:mb-14 md:flex-row md:items-end md:justify-between">
           <Reveal className="max-w-[640px]">
@@ -212,33 +168,14 @@ export function Approach() {
         </div>
 
         <Reveal delay={80}>
-          <div
-            className="overflow-hidden rounded-[24px] border border-white/10 bg-white/[0.03]"
-            onMouseEnter={() => setPaused(true)}
-            onMouseLeave={() => setPaused(false)}
-            onFocusCapture={() => setPaused(true)}
-            onBlurCapture={() => setPaused(false)}
-          >
-            {/* Progress track */}
+          <div className="overflow-hidden rounded-[24px] border border-white/10 bg-white/[0.03]">
             <div className="flex h-1 w-full bg-white/5">
               {steps.map((s, i) => (
-                <div
-                  key={s.n}
-                  className="relative h-full flex-1 overflow-hidden"
-                >
+                <div key={s.n} className="relative h-full flex-1 overflow-hidden">
                   <div
-                    className={`absolute inset-y-0 left-0 bg-orange transition-all duration-500 ${
-                      i < active ? "w-full" : i === active ? "w-full" : "w-0"
+                    className={`absolute inset-y-0 left-0 bg-orange transition-[width] duration-400 ease-out ${
+                      i <= active ? "w-full" : "w-0"
                     }`}
-                    style={
-                      i === active
-                        ? {
-                            animation: paused
-                              ? "none"
-                              : "draw-bar 5.2s linear both",
-                          }
-                        : undefined
-                    }
                   />
                 </div>
               ))}
@@ -252,10 +189,7 @@ export function Approach() {
                     <button
                       key={s.n}
                       type="button"
-                      onClick={() => {
-                        setActive(i);
-                        setPaused(true);
-                      }}
+                      onClick={() => setActive(i)}
                       className={`group flex w-full items-start gap-4 border-b border-white/10 px-5 py-5 text-left transition last:border-b-0 md:px-7 md:py-6 ${
                         on ? "bg-white/[0.06]" : "hover:bg-white/[0.03]"
                       }`}
@@ -263,7 +197,7 @@ export function Approach() {
                       <span
                         className={`mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-[12px] font-medium transition ${
                           on
-                            ? "step-dot-active bg-orange text-white"
+                            ? "bg-orange text-white"
                             : "bg-white/10 text-white/60"
                         }`}
                       >
@@ -294,8 +228,8 @@ export function Approach() {
                       alt=""
                       fill
                       sizes="(max-width: 768px) 100vw, 50vw"
-                      className={`object-cover transition duration-700 ${
-                        active === 0 ? "opacity-100 scale-100" : "opacity-25 scale-105"
+                      className={`object-cover transition-opacity duration-500 ${
+                        active === 0 ? "opacity-100" : "opacity-25"
                       }`}
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />

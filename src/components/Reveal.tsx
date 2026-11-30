@@ -7,10 +7,7 @@ type RevealProps = {
   className?: string;
   /** Stagger delay in ms */
   delay?: number;
-  /** as block or inline-block wrapper */
   as?: "div" | "span" | "li" | "article";
-  /** Optional once (default true) */
-  once?: boolean;
 };
 
 export function Reveal({
@@ -18,14 +15,13 @@ export function Reveal({
   className = "",
   delay = 0,
   as: Tag = "div",
-  once = true,
 }: RevealProps) {
   const ref = useRef<HTMLElement | null>(null);
   const [shown, setShown] = useState(false);
 
   useEffect(() => {
     const el = ref.current;
-    if (!el) return;
+    if (!el || shown) return;
 
     const reduced =
       typeof window !== "undefined" &&
@@ -39,17 +35,16 @@ export function Reveal({
       ([entry]) => {
         if (entry.isIntersecting) {
           setShown(true);
-          if (once) io.disconnect();
-        } else if (!once) {
-          setShown(false);
+          io.disconnect();
         }
       },
-      { threshold: 0.14, rootMargin: "0px 0px -8% 0px" },
+      // Reveal early; avoid threshold edge thrash near sticky header
+      { threshold: 0.01, rootMargin: "0px 0px -40px 0px" },
     );
 
     io.observe(el);
     return () => io.disconnect();
-  }, [once]);
+  }, [shown]);
 
   const style = {
     "--reveal-delay": `${delay}ms`,
