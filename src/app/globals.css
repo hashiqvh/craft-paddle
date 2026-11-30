@@ -3,11 +3,14 @@
 @tailwind utilities;
 
 :root {
-  --ink: #0f0f0f;
-  --mute: #5c5c5c;
-  --line: #e6e6e6;
-  --paper: #fafafa;
-  --blue: #2f5bff;
+  --ink: #0a0a0a;
+  --mute: #5c564c;
+  --line: #e5dfd3;
+  --paper: #faf7f0;
+  --cream: #f7f3ea;
+  --sand: #ebe4d6;
+  --orange: #ff8933;
+  --blue: #3b82f6;
 }
 
 * {
@@ -20,7 +23,7 @@ html {
 
 body {
   margin: 0;
-  background: #fff;
+  background: var(--paper);
   color: var(--ink);
   font-family: "Inter Tight", Inter, system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
@@ -28,8 +31,8 @@ body {
 }
 
 ::selection {
-  background: #dbe4ff;
-  color: #0f0f0f;
+  background: #ffd7b8;
+  color: #0a0a0a;
 }
 
 a {
@@ -37,64 +40,76 @@ a {
   text-decoration: none;
 }
 
-.grid-bg {
-  background-image:
-    linear-gradient(to right, rgba(0, 0, 0, 0.045) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(0, 0, 0, 0.045) 1px, transparent 1px);
-  background-size: 80px 80px;
-}
-
 .section-rule {
   border-top: 1px solid var(--line);
 }
 
 .eyebrow {
-  font-family: "Martian Mono", ui-monospace, monospace;
-  font-size: 11px;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--blue);
+  font-size: 14px;
+  font-style: italic;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+
+.eyebrow::before {
+  content: "";
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin-right: 8px;
+  background: var(--ink);
+  vertical-align: middle;
 }
 
 .btn-primary {
   display: inline-flex;
   align-items: center;
-  gap: 0.45rem;
-  background: #0f0f0f;
+  gap: 0.4rem;
+  background: var(--orange);
   color: #fff;
-  border-radius: 4px;
-  padding: 0.8rem 1.15rem;
-  font-size: 14px;
+  border-radius: 999px;
+  padding: 0.85rem 1.35rem;
+  font-size: 15px;
   font-weight: 500;
   letter-spacing: -0.01em;
-  box-shadow: 3px 3px 0 0 #2f5bff;
-  transition: transform 140ms ease, box-shadow 140ms ease;
+  transition: background 140ms ease, transform 140ms ease;
 }
 
 .btn-primary:hover {
-  transform: translate(-1px, -1px);
-  box-shadow: 4px 4px 0 0 #2f5bff;
+  background: #ff7a1a;
+  transform: translateY(-1px);
 }
 
 .btn-secondary {
   display: inline-flex;
   align-items: center;
-  gap: 0.45rem;
-  background: #fff;
-  color: #0f0f0f;
-  border: 1px solid #0f0f0f;
-  border-radius: 4px;
-  padding: 0.8rem 1.15rem;
-  font-size: 14px;
+  gap: 0.4rem;
+  background: #0a0a0a;
+  color: #fff;
+  border-radius: 999px;
+  padding: 0.85rem 1.35rem;
+  font-size: 15px;
   font-weight: 500;
   letter-spacing: -0.01em;
-  box-shadow: 3px 3px 0 0 #d0d0d0;
-  transition: transform 140ms ease, box-shadow 140ms ease;
+  transition: background 140ms ease, transform 140ms ease;
 }
 
 .btn-secondary:hover {
-  transform: translate(-1px, -1px);
-  box-shadow: 4px 4px 0 0 #d0d0d0;
+  background: #222;
+  transform: translateY(-1px);
+}
+
+.btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: transparent;
+  color: var(--ink);
+  border: 1px solid var(--ink);
+  border-radius: 999px;
+  padding: 0.8rem 1.25rem;
+  font-size: 15px;
+  font-weight: 500;
 }
 
 @keyframes fade-up {
@@ -122,56 +137,14 @@ a {
   animation-delay: 240ms;
 }
 
-/* Hero isometric stack */
-.hero-cube-cell {
+.hero-label {
   opacity: 0;
-  transform: translateY(18px);
-  animation: hero-cell-in 720ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
-}
-
-@keyframes hero-cell-in {
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-.hero-cube-float {
-  animation: hero-float 3.6s ease-in-out infinite;
-  transform-origin: center;
-}
-
-@keyframes hero-float {
-  0%,
-  100% {
-    transform: translate(0, 0);
-  }
-  50% {
-    transform: translate(-6px, -14px);
-  }
-}
-
-.hero-cube-dot {
-  opacity: 0;
-  animation: hero-dot-in 600ms ease forwards;
-}
-
-@keyframes hero-dot-in {
-  to {
-    opacity: 0.55;
-  }
-}
-
-.hero-cube-foot {
-  opacity: 0;
-  animation: hero-dot-in 900ms ease 200ms forwards;
+  animation: fade-up 700ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .hero-cube-cell,
-  .hero-cube-float,
-  .hero-cube-dot,
-  .hero-cube-foot {
+  .fade-up,
+  .hero-label {
     animation: none !important;
     opacity: 1;
     transform: none;

@@ -54,39 +54,34 @@ const services = [
 
 export function Services() {
   return (
-    <section id="services" className="section-rule">
-      <div className="mx-auto max-w-[1200px] px-5 py-16 md:px-8 md:py-20">
-        <div className="mb-10 flex flex-col gap-4 md:mb-12 md:flex-row md:items-end md:justify-between">
-          <div className="max-w-[620px]">
-            <p className="eyebrow">01 · Services</p>
-            <h2 className="mt-3 font-serif text-[34px] font-medium leading-[1.05] tracking-[-0.03em] md:text-[44px]">
-              Six product lines.{" "}
-              <span className="text-[#9a9a9a]">One studio that ships them.</span>
-            </h2>
-          </div>
-          <p className="max-w-[300px] text-[14px] leading-relaxed text-mute md:pb-1 md:text-right">
+    <section id="services" className="bg-paper">
+      <div className="mx-auto max-w-[1200px] px-5 py-16 md:px-8 md:py-24">
+        <div className="mb-10 max-w-[640px] md:mb-14">
+          <p className="eyebrow">What we ship</p>
+          <h2 className="mt-4 text-[36px] font-semibold leading-[1.1] tracking-[-0.035em] md:text-[48px]">
+            Six product lines. One studio that ships them.
+          </h2>
+          <p className="mt-4 max-w-[480px] text-[16px] leading-relaxed text-mute">
             Start with a focused slice — or a custom build around the process
             that is actually broken.
           </p>
         </div>
 
-        <div className="grid gap-px overflow-hidden border border-line bg-line sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {services.map((s) => (
             <article
               key={s.code}
-              className="group flex flex-col bg-white transition-colors hover:bg-[#fbfbfd]"
+              className="group flex flex-col overflow-hidden rounded-card border border-line bg-white transition hover:border-ink/15 hover:shadow-[0_12px_40px_rgba(10,10,10,0.06)]"
             >
-              <div className="flex aspect-[5/4] items-center justify-center overflow-hidden border-b border-line bg-[#f7f8fb] p-5 md:p-7">
-                <s.Icon className="h-[85%] w-[85%] max-h-[210px] transition duration-300 group-hover:scale-[1.03]" />
+              <div className="flex aspect-[5/4] items-center justify-center bg-cream p-6">
+                <s.Icon className="h-[85%] w-[85%] max-h-[200px] transition duration-300 group-hover:scale-[1.03]" />
               </div>
-              <div className="flex flex-1 flex-col p-6 md:p-7">
+              <div className="flex flex-1 flex-col p-6">
                 <div className="flex items-baseline justify-between gap-3">
-                  <h3 className="font-serif text-[26px] font-medium tracking-[-0.02em]">
+                  <h3 className="text-[22px] font-semibold tracking-[-0.02em]">
                     {s.title}
                   </h3>
-                  <span className="font-mono text-[10px] uppercase tracking-[0.12em] text-blue">
-                    Layer {s.code}
-                  </span>
+                  <span className="text-[12px] text-mute">{s.code}</span>
                 </div>
                 <p className="mt-3 flex-1 text-[14px] leading-relaxed text-mute">
                   {s.body}
@@ -95,7 +90,7 @@ export function Services() {
                   {s.tags.map((t) => (
                     <span
                       key={t}
-                      className="border border-line bg-paper px-2 py-1 font-mono text-[10px] uppercase tracking-[0.06em] text-[#6b6b6b]"
+                      className="rounded-full bg-sand px-2.5 py-1 text-[11px] text-ink/70"
                     >
                       {t}
                     </span>

@@ -27,58 +27,49 @@ const steps = [
 
 export function Approach() {
   return (
-    <section id="approach" className="section-rule bg-paper">
-      <div className="mx-auto max-w-[1200px] px-5 py-16 md:px-8 md:py-20">
-        <div className="mb-10 flex flex-col gap-3 md:mb-12 md:flex-row md:items-end md:justify-between">
-          <div className="max-w-[640px]">
-            <p className="eyebrow">02 · Approach</p>
-            <h2 className="mt-3 font-serif text-[34px] font-medium leading-[1.05] tracking-[-0.03em] md:text-[44px]">
-              Four steps.{" "}
-              <span className="text-[#9a9a9a]">
-                One path from problem to production.
-              </span>
-            </h2>
-          </div>
-          <p className="max-w-[280px] text-[14px] leading-relaxed text-mute md:text-right">
+    <section id="approach" className="border-t border-line bg-cream">
+      <div className="mx-auto max-w-[1200px] px-5 py-16 md:px-8 md:py-24">
+        <div className="mb-10 max-w-[640px] md:mb-14">
+          <p className="eyebrow">How we work</p>
+          <h2 className="mt-4 text-[36px] font-semibold leading-[1.1] tracking-[-0.035em] md:text-[48px]">
+            Four steps. One path from problem to production.
+          </h2>
+          <p className="mt-4 max-w-[440px] text-[16px] leading-relaxed text-mute">
             Short feedback loops and software your team can operate after we
             leave.
           </p>
         </div>
 
-        <div className="grid gap-px overflow-hidden border border-line bg-line lg:grid-cols-4">
+        <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-4">
           {steps.map((s) => (
             <article
               key={s.n}
-              className="group relative flex min-h-[280px] flex-col bg-white p-6 transition-colors hover:bg-[#fbfbfd] md:p-7"
+              className="flex min-h-[260px] flex-col rounded-card border border-line bg-white p-6"
             >
-              <div className="mb-8 flex items-center justify-between">
-                <span className="flex h-9 w-9 items-center justify-center border border-ink bg-ink font-mono text-[12px] text-white">
+              <div className="mb-6 flex items-center gap-3">
+                <span className="flex h-8 w-8 items-center justify-center rounded-full bg-ink text-[12px] font-medium text-white">
                   {s.n}
                 </span>
-                <span className="h-px flex-1 mx-4 bg-line" />
-                <span className="h-2 w-2 rotate-45 bg-blue" />
+                <span className="h-px flex-1 bg-line" />
+                <span className="h-2 w-2 rounded-sm bg-orange" />
               </div>
-              <h3 className="font-serif text-[26px] font-medium tracking-[-0.02em]">
+              <h3 className="text-[22px] font-semibold tracking-[-0.02em]">
                 {s.title}
               </h3>
               <p className="mt-3 flex-1 text-[14px] leading-relaxed text-mute">
                 {s.body}
               </p>
-              <p className="mt-6 font-mono text-[10px] uppercase tracking-[0.08em] text-[#8a8a8a]">
-                {s.meta}
-              </p>
+              <p className="mt-6 text-[12px] text-mute">{s.meta}</p>
             </article>
           ))}
         </div>
 
-        <div className="mt-8 grid gap-px overflow-hidden border border-line bg-line md:grid-cols-[1.1fr_0.9fr]">
-          <div className="bg-white p-6 md:p-8">
-            <p className="font-mono text-[11px] uppercase tracking-[0.1em] text-blue">
-              Engagement models
-            </p>
-            <div className="mt-5 grid gap-5 sm:grid-cols-2">
+        <div className="mt-4 grid gap-4 overflow-hidden rounded-card border border-line bg-white md:grid-cols-[1.15fr_0.85fr]">
+          <div className="p-7 md:p-9">
+            <p className="eyebrow">Engagement models</p>
+            <div className="mt-6 grid gap-6 sm:grid-cols-2">
               <div>
-                <h3 className="font-serif text-[22px] font-medium">
+                <h3 className="text-[20px] font-semibold tracking-[-0.02em]">
                   Fixed scope
                 </h3>
                 <p className="mt-2 text-[14px] leading-relaxed text-mute">
@@ -87,7 +78,7 @@ export function Approach() {
                 </p>
               </div>
               <div>
-                <h3 className="font-serif text-[22px] font-medium">
+                <h3 className="text-[20px] font-semibold tracking-[-0.02em]">
                   Embedded squad
                 </h3>
                 <p className="mt-2 text-[14px] leading-relaxed text-mute">
@@ -97,11 +88,11 @@ export function Approach() {
               </div>
             </div>
           </div>
-          <div className="flex items-center justify-center bg-[#f4f6fb] p-6 md:p-8">
+          <div className="flex items-center justify-center bg-sand/60 p-6 md:p-8">
             <img
               src="/media/approach-stack.jpg"
               alt="Discover, design, build, ship delivery stack"
-              className="w-full max-w-[320px] object-contain"
+              className="w-full max-w-[300px] object-contain"
             />
           </div>
         </div>

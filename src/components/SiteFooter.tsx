@@ -24,7 +24,7 @@ const cols = [
 
 export function SiteFooter() {
   return (
-    <footer className="border-t border-line bg-white">
+    <footer className="border-t border-line bg-cream">
       <div className="mx-auto grid max-w-[1200px] gap-10 px-5 py-12 md:grid-cols-[1.2fr_1fr_1fr] md:px-8">
         <div>
           <Logo />
@@ -35,13 +35,11 @@ export function SiteFooter() {
         </div>
         {cols.map((col) => (
           <div key={col.title}>
-            <p className="font-mono text-[11px] uppercase tracking-[0.08em] text-mute">
-              {col.title}
-            </p>
+            <p className="text-[13px] font-medium text-mute">{col.title}</p>
             <ul className="mt-4 space-y-2 text-[14px]">
               {col.links.map((l) => (
                 <li key={l.label}>
-                  <a href={l.href} className="hover:text-blue">
+                  <a href={l.href} className="hover:text-orange">
                     {l.label}
                   </a>
                 </li>
@@ -51,7 +49,7 @@ export function SiteFooter() {
         ))}
       </div>
       <div className="border-t border-line">
-        <div className="mx-auto flex max-w-[1200px] flex-col gap-2 px-5 py-4 font-mono text-[11px] uppercase tracking-[0.06em] text-mute md:flex-row md:items-center md:justify-between md:px-8">
+        <div className="mx-auto flex max-w-[1200px] flex-col gap-2 px-5 py-4 text-[12px] text-mute md:flex-row md:items-center md:justify-between md:px-8">
           <span>© {new Date().getFullYear()} CraftPaddle</span>
           <span>Built for operators · Shipped by builders</span>
         </div>

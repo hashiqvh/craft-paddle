@@ -1,4 +1,3 @@
-import { BlueprintFrame } from "@/components/BlueprintFrame";
 import { SiteHeader } from "@/components/SiteHeader";
 import { Hero } from "@/components/Hero";
 import { TrustBar } from "@/components/TrustBar";
@@ -10,8 +9,7 @@ import { SiteFooter } from "@/components/SiteFooter";
 
 export default function HomePage() {
   return (
-    <main className="relative">
-      <BlueprintFrame />
+    <main>
       <SiteHeader />
       <Hero />
       <TrustBar />

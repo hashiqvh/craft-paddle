@@ -1,35 +1,59 @@
-import { HeroCube } from "./HeroCube";
+const labels = [
+  { text: "CRM pipelines", top: "56%", left: "6%" },
+  { text: "ERP inventory", top: "40%", left: "26%" },
+  { text: "HRMS onboarding", top: "66%", left: "34%" },
+  { text: "Custom workflows", top: "32%", left: "60%" },
+  { text: "Websites & portals", top: "50%", left: "70%" },
+  { text: "Mobile apps", top: "70%", left: "78%" },
+];
 
 export function Hero() {
   return (
-    <section className="relative overflow-hidden border-b border-line">
-      <div className="grid-bg absolute inset-0 opacity-40" aria-hidden />
-      <div className="relative mx-auto grid max-w-[1200px] items-center gap-8 px-5 pb-12 pt-14 md:grid-cols-[1.05fr_0.95fr] md:gap-10 md:px-8 md:pb-10 md:pt-20">
-        <div className="relative z-10 max-w-[560px]">
-          <p className="eyebrow fade-up inline-flex items-center gap-2">
-            <span className="inline-block h-1.5 w-1.5 bg-blue" aria-hidden />
-            CraftPaddle · Software solutions studio
-          </p>
-          <h1 className="fade-up delay-1 mt-5 font-serif text-[44px] font-medium leading-[1.02] tracking-[-0.04em] text-ink md:text-[58px]">
-            Build the systems your business runs on{" "}
-            <span className="text-[#9a9a9a]">block by block.</span>
-          </h1>
-          <p className="fade-up delay-2 mt-5 max-w-[460px] text-[16px] leading-[1.6] text-mute md:text-[17px]">
-            We design and ship CRM, ERP, HRMS, websites, and mobile apps —
-            practical software that fixes real operational problems.
-          </p>
-          <div className="fade-up delay-3 mt-9 flex flex-wrap gap-3">
-            <a href="#contact" className="btn-primary">
-              Start a project <span aria-hidden>↗</span>
-            </a>
-            <a href="#services" className="btn-secondary">
-              View services
-            </a>
+    <section className="relative overflow-hidden bg-cream">
+      <div className="relative min-h-[680px] md:min-h-[800px] lg:min-h-[860px]">
+        <div className="relative z-20 mx-auto max-w-[1200px] px-5 pt-12 md:px-8 md:pt-16">
+          <div className="max-w-[560px]">
+            <p className="eyebrow fade-up">Software solutions studio</p>
+            <h1 className="fade-up delay-1 mt-5 text-[42px] font-semibold leading-[1.08] tracking-[-0.035em] text-ink md:text-[56px]">
+              Build the systems your business runs on block by block.
+            </h1>
+            <p className="fade-up delay-2 mt-5 max-w-[460px] text-[17px] leading-[1.55] text-mute">
+              We design and ship CRM, ERP, HRMS, websites, and mobile apps —
+              practical software that fixes real operational problems.
+            </p>
+            <div className="fade-up delay-3 mt-8 flex flex-wrap gap-3">
+              <a href="#contact" className="btn-primary">
+                Start a project <span aria-hidden>→</span>
+              </a>
+              <a href="#services" className="btn-ghost !border-ink/20">
+                View services
+              </a>
+            </div>
           </div>
         </div>
 
-        <div className="fade-up delay-2 relative mx-auto w-full max-w-[520px]">
-          <HeroCube />
+        <div className="pointer-events-none absolute inset-x-0 bottom-0 top-[160px] select-none md:top-[100px]">
+          <img
+            src="/media/hero-scene.svg"
+            alt="Modular operations systems illustrated as an isometric campus"
+            className="absolute bottom-[-4%] left-1/2 h-[72%] w-auto max-w-none -translate-x-[48%] object-contain object-bottom sm:h-[78%] md:bottom-[-6%] md:h-[90%] md:-translate-x-[44%] lg:h-[96%]"
+          />
+
+          <div className="absolute inset-0 mx-auto hidden max-w-[1400px] md:block">
+            {labels.map((l, i) => (
+              <span
+                key={l.text}
+                className="hero-label absolute rounded-full border border-black/[0.06] bg-sand/90 px-3 py-1.5 text-[12px] tracking-[-0.01em] text-ink/80 shadow-sm backdrop-blur-sm"
+                style={{
+                  top: l.top,
+                  left: l.left,
+                  animationDelay: `${400 + i * 90}ms`,
+                }}
+              >
+                {l.text}
+              </span>
+            ))}
+          </div>
         </div>
       </div>
     </section>

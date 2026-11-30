@@ -1,12 +1,12 @@
 export function Logo({ className = "" }: { className?: string }) {
   return (
-    <a href="/" className={`inline-flex items-center gap-2 ${className}`} aria-label="CraftPaddle home">
+    <a href="/" className={`inline-flex items-center gap-2.5 ${className}`} aria-label="CraftPaddle home">
       <svg width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden>
-        <rect x="1" y="8" width="8" height="8" stroke="#0f0f0f" strokeWidth="1.4" transform="skewY(-12)" />
-        <rect x="7" y="4" width="8" height="8" fill="#2f5bff" stroke="#0f0f0f" strokeWidth="1.4" transform="skewY(-12)" />
-        <rect x="13" y="1" width="8" height="8" stroke="#0f0f0f" strokeWidth="1.4" transform="skewY(-12)" />
+        <rect x="1.5" y="1.5" width="19" height="19" rx="4" stroke="#0a0a0a" strokeWidth="1.5" />
+        <path d="M5 17L17 5" stroke="#ff8933" strokeWidth="2.2" strokeLinecap="round" />
+        <path d="M7 5h4M5 7v4" stroke="#0a0a0a" strokeWidth="1.4" strokeLinecap="round" />
       </svg>
-      <span className="text-[17px] font-medium tracking-tight">craftpaddle</span>
+      <span className="text-[17px] font-semibold tracking-[-0.02em]">CraftPaddle</span>
     </a>
   );
 }

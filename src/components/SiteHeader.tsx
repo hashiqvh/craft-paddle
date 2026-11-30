@@ -22,28 +22,22 @@ export function SiteHeader() {
 
   return (
     <header
-      className={`sticky top-0 z-40 border-b border-line backdrop-blur ${
-        scrolled ? "bg-white/95" : "bg-white/90"
+      className={`sticky top-0 z-40 border-b border-line/80 backdrop-blur ${
+        scrolled ? "bg-paper/95" : "bg-paper/80"
       }`}
     >
       <div className="mx-auto flex h-[64px] max-w-[1200px] items-center justify-between px-5 md:px-8">
         <Logo />
-        <nav className="hidden items-center gap-7 font-mono text-[11px] uppercase tracking-[0.1em] text-ink/55 md:flex">
+        <nav className="hidden items-center gap-7 text-[14px] text-ink/70 md:flex">
           {links.map((l) => (
             <a key={l.href} href={l.href} className="transition hover:text-ink">
               {l.label}
             </a>
           ))}
         </nav>
-        <div className="hidden items-center gap-5 md:flex">
-          <a
-            href="#contact"
-            className="font-mono text-[11px] uppercase tracking-[0.1em] text-ink/55 transition hover:text-ink"
-          >
-            Contact
-          </a>
-          <a href="#contact" className="btn-primary !rounded-[4px] !px-3.5 !py-2 text-[13px]">
-            Start a project <span aria-hidden>↗</span>
+        <div className="hidden items-center gap-3 md:flex">
+          <a href="#contact" className="btn-secondary !px-4 !py-2 text-[13px]">
+            Start a project <span aria-hidden>→</span>
           </a>
         </div>
         <button
@@ -60,7 +54,7 @@ export function SiteHeader() {
         </button>
       </div>
       {open ? (
-        <div className="border-t border-line bg-white px-5 py-5 md:hidden">
+        <div className="border-t border-line bg-paper px-5 py-5 md:hidden">
           <div className="flex flex-col gap-4 text-[15px]">
             {links.map((l) => (
               <a key={l.href} href={l.href} onClick={() => setOpen(false)}>
@@ -72,7 +66,7 @@ export function SiteHeader() {
               className="btn-primary mt-2 w-fit text-[13px]"
               onClick={() => setOpen(false)}
             >
-              Start a project ↗
+              Start a project →
             </a>
           </div>
         </div>

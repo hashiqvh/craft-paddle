@@ -1,12 +1,13 @@
 type IconProps = { className?: string };
 
-const blue = "#2f5bff";
-const blueDeep = "#2448d6";
+const blue = "#3b82f6";
+const blueDeep = "#2563eb";
+const orange = "#ff8933";
 const white = "#ffffff";
-const soft = "#eef1f7";
-const mid = "#c8d0de";
-const side = "#d7dde8";
-const ink = "#0f0f0f";
+const soft = "#f3eee4";
+const mid = "#d4cdc0";
+const side = "#e5dfd3";
+const ink = "#0a0a0a";
 
 function Ground({ cx = 100, cy = 168, rx = 52, ry = 9 }: { cx?: number; cy?: number; rx?: number; ry?: number }) {
   return <ellipse cx={cx} cy={cy} rx={rx} ry={ry} fill="#0f0f0f" opacity="0.07" />;
@@ -19,7 +20,7 @@ export function IconCrm({ className }: IconProps) {
       {[
         { x: 86, y: 22, person: mid },
         { x: 58, y: 34, person: mid },
-        { x: 30, y: 46, person: blue },
+        { x: 30, y: 46, person: orange },
       ].map((c, i) => (
         <g key={i} transform={`translate(${c.x},${c.y})`}>
           <rect x="0" y="10" width="56" height="98" rx="8" fill={i === 2 ? white : soft} stroke={ink} strokeWidth="1.4" />
@@ -49,9 +50,9 @@ export function IconErp({ className }: IconProps) {
         <path d="M28 44l28-16v30l-28 16V44z" fill={soft} stroke={ink} strokeWidth="1.1" />
       </g>
       <g transform="translate(38,38)">
-        <path d="M0 28l28-16 28 16v30l-28 16L0 58V28z" fill={blue} stroke={ink} strokeWidth="1.3" />
-        <path d="M0 28l28 16v30L0 58V28z" fill={blueDeep} stroke={ink} strokeWidth="1.1" />
-        <path d="M28 44l28-16v30l-28 16V44z" fill="#4a74ff" stroke={ink} strokeWidth="1.1" />
+        <path d="M0 28l28-16 28 16v30l-28 16L0 58V28z" fill={orange} stroke={ink} strokeWidth="1.3" />
+        <path d="M0 28l28 16v30L0 58V28z" fill="#e67620" stroke={ink} strokeWidth="1.1" />
+        <path d="M28 44l28-16v30l-28 16V44z" fill="#ff9d52" stroke={ink} strokeWidth="1.1" />
         <path d="M28 12v46" stroke="#fff" strokeWidth="4" strokeLinecap="round" opacity="0.75" />
       </g>
       {/* clipboard */}
@@ -182,8 +183,8 @@ export function IconCustom({ className }: IconProps) {
       </g>
       {/* center connecting piece */}
       <g transform="translate(72,72)">
-        <rect x="0" y="0" width="52" height="52" rx="10" fill={blue} stroke={ink} strokeWidth="1.4" />
-        <path d="M52 8l10 8v36l-10 8V8z" fill={blueDeep} stroke={ink} strokeWidth="1.1" />
+        <rect x="0" y="0" width="52" height="52" rx="10" fill={orange} stroke={ink} strokeWidth="1.4" />
+        <path d="M52 8l10 8v36l-10 8V8z" fill="#e67620" stroke={ink} strokeWidth="1.1" />
         <path d="M16 16h20v20H16z" fill="#fff" opacity="0.25" />
       </g>
     </svg>
