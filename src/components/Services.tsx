@@ -1,45 +1,54 @@
+import {
+  IconCrm,
+  IconErp,
+  IconHrms,
+  IconWeb,
+  IconMobile,
+  IconCustom,
+} from "./ServiceIcons";
+
 const services = [
   {
     code: "01",
     title: "CRM",
     body: "Pipelines, lead capture, and customer 360 workflows shaped around how your team sells.",
     tags: ["Leads", "Pipeline", "Automation"],
-    image: "/media/icon-crm.jpg",
+    Icon: IconCrm,
   },
   {
     code: "02",
     title: "ERP",
     body: "Orders, inventory, and finance in one connected system — without enterprise bloat.",
     tags: ["Orders", "Inventory", "Finance"],
-    image: "/media/icon-erp.jpg",
+    Icon: IconErp,
   },
   {
     code: "03",
     title: "HRMS",
     body: "Hiring, attendance, and employee self-serve that cut admin load for people teams.",
     tags: ["People", "Attendance", "Self-serve"],
-    image: "/media/icon-hrms.jpg",
+    Icon: IconHrms,
   },
   {
     code: "04",
     title: "Websites",
     body: "Marketing sites and portals that look sharp, convert, and stay easy to iterate.",
     tags: ["Marketing", "Portals", "CMS"],
-    image: "/media/icon-web.jpg",
+    Icon: IconWeb,
   },
   {
     code: "05",
     title: "Mobile apps",
     body: "iOS and Android for customers and field teams — including offline-friendly patterns.",
     tags: ["iOS", "Android", "Field ops"],
-    image: "/media/icon-mobile.jpg",
+    Icon: IconMobile,
   },
   {
     code: "06",
     title: "Custom solutions",
     body: "Integrations and internal tools when off-the-shelf software stops fitting the process.",
     tags: ["APIs", "Internal tools", "Workflows"],
-    image: "/media/icon-custom.jpg",
+    Icon: IconCustom,
   },
 ];
 
@@ -67,12 +76,8 @@ export function Services() {
               key={s.code}
               className="group flex flex-col bg-white transition-colors hover:bg-[#fbfbfd]"
             >
-              <div className="aspect-[5/4] overflow-hidden border-b border-line bg-[#f7f8fb]">
-                <img
-                  src={s.image}
-                  alt=""
-                  className="h-full w-full object-cover transition duration-300 group-hover:scale-[1.03]"
-                />
+              <div className="flex aspect-[5/4] items-center justify-center overflow-hidden border-b border-line bg-[#f7f8fb] p-5 md:p-7">
+                <s.Icon className="h-[85%] w-[85%] max-h-[210px] transition duration-300 group-hover:scale-[1.03]" />
               </div>
               <div className="flex flex-1 flex-col p-6 md:p-7">
                 <div className="flex items-baseline justify-between gap-3">
