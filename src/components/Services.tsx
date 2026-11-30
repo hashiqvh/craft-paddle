@@ -67,11 +67,11 @@ export function Services() {
               key={s.code}
               className="group flex flex-col bg-white transition-colors hover:bg-[#fbfbfd]"
             >
-              <div className="flex h-[200px] items-center justify-center border-b border-line bg-[#f7f8fb] px-8">
+              <div className="aspect-[5/4] overflow-hidden border-b border-line bg-[#f7f8fb]">
                 <img
                   src={s.image}
                   alt=""
-                  className="h-[140px] w-[140px] object-contain transition duration-300 group-hover:scale-[1.04]"
+                  className="h-full w-full object-cover transition duration-300 group-hover:scale-[1.03]"
                 />
               </div>
               <div className="flex flex-1 flex-col p-6 md:p-7">
