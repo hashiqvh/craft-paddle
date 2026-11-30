@@ -2,7 +2,6 @@ import { BlueprintFrame } from "@/components/BlueprintFrame";
 import { SiteHeader } from "@/components/SiteHeader";
 import { Hero } from "@/components/Hero";
 import { TrustBar } from "@/components/TrustBar";
-import { LogoCloud } from "@/components/LogoCloud";
 import { Services } from "@/components/Services";
 import { Approach } from "@/components/Approach";
 import { Company } from "@/components/Company";
@@ -16,7 +15,6 @@ export default function HomePage() {
       <SiteHeader />
       <Hero />
       <TrustBar />
-      <LogoCloud />
       <Services />
       <Approach />
       <Company />
